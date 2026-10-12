@@ -46,7 +46,7 @@ int main(void)
 		}
 		else if (cmd == "SEARCH")
 		{
-			
+			book.search();
 		}
 		else if (cmd == "EXIT")
 			break ;
