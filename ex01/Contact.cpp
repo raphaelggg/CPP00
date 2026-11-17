@@ -71,4 +71,3 @@ void Contact::setNickname(const std::string &nickname){
 void Contact::setDarkestSecret(const std::string &darkest_secret){
 	_darkestsecret = darkest_secret;
 }
-

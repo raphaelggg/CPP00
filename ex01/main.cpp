@@ -30,7 +30,7 @@ int main(void)
 {
 	PhoneBook book;
 	std::string cmd;
-	std::string prompt = "Command (ADD, SEARCH, EXIT): ";
+	std::string prompt = "Tap a command (ADD, SEARCH, EXIT): ";
 
 	while (true)
 	{

@@ -51,7 +51,7 @@ void PhoneBook::search(void) const{
 		return (void)(std::cout << "Invalid index.\n");
 	index = line[0] - '0';
 	if (index >= _count)
-		return (void)(std::cout << "Out limits index.\n");
+		return (void)(std::cout << "Index out of limits.\n");
 	printContact(_contacts[index]);
 }
 

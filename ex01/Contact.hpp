@@ -18,23 +18,13 @@ class Contact{
 	~Contact(void); //destructeur
 
 	/* == Getter == */
-	// std::string &getPhoneNumber(void);
 	const std::string &GetPhoneNumber(void) const;
-
-	// std::string &getFirstName(void);
 	const std::string &GetFirstName(void) const;
-
-	// std::string &getLastName(void);
 	const std::string &GetLastName(void) const;
-
-	// std::string &getNickname(void);
 	const std::string &GetNickname(void) const;
-
-	// std::string &getDarkestSecret(void);
 	const std::string &GetDarkestSecret(void) const;
 
 	/* == Setter == */
-
 	void setPhoneNumber(const std::string &phone_number);
 	void setFirstName(const std::string &first_name);
 	void setLastName(const std::string &last_name);
